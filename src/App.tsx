@@ -1,6 +1,7 @@
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 import { DefaultProviders } from "./components/providers/default.tsx";
 import AdminGate from "./components/admin-gate.tsx";
+import { DemoBanner } from "./components/demo-banner.tsx";
 import AppLayout from "./components/app-layout.tsx";
 import { StoreProvider } from "./lib/store.tsx";
 import AuthCallback from "./pages/auth/Callback.tsx";
@@ -20,6 +21,7 @@ import ConfigPage from "./pages/cau-hinh/page.tsx";
 export default function App() {
   return (
     <DefaultProviders>
+        <DemoBanner />
         <BrowserRouter>
           <Routes>
             <Route path="/auth/callback" element={<AuthCallback />} />
