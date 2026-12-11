@@ -1,0 +1,14 @@
+{
+  "source": "Hercules exported React + TypeScript + Vite",
+  "target": "Supabase Auth / PostgREST / Storage / Cloudflare Pages",
+  "supabase_project_id": "yjtmgfqwtdgxjddxxuhd",
+  "sql_applied_to_live_project": false,
+  "frontend_typecheck_confirmed": false,
+  "frontend_build_confirmed": false,
+  "end_to_end_confirmed": false,
+  "offline_typescript_syntax_parse": "pass",
+  "local_relative_imports": "pass",
+  "offline_business_tests_passed": 4,
+  "safe_for_production": false,
+  "reason_not_production_ready": "npm registry unavailable; no live Supabase access or integration validation"
+}
